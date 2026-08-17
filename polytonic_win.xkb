@@ -1,0 +1,61 @@
+
+// Greek Polytonic matching Windows 11 keyboard layout.
+// Dead key proxy map (all confirmed collision-free via xkbcomp round-trip alias testing —
+// do not swap any of these for a "nicer sounding" dead_ keysym without re-testing; several
+// obvious choices turned out to be aliases of other keysyms, or to have unrelated built-in
+// meaning in IBus's compose engine):
+//   dead_hook           = smooth + acute
+//   dead_horn           = rough + acute
+//   dead_belowdiaeresis = smooth + grave
+//   dead_doublegrave    = rough + grave
+//   dead_stroke         = smooth + circumflex
+//   dead_belowring      = rough + circumflex
+//   dead_belowmacron    = diaeresis + acute
+//   dead_belowcircumflex = smooth + iota-subscript
+//   dead_abovedot       = rough + iota-subscript
+//   dead_belowbreve     = circumflex + iota-subscript
+//   dead_currency       = grave + iota-subscript
+//   dead_invertedbreve  = acute + iota-subscript
+//   dead_belowcomma     = smooth + acute + iota-subscript
+//   dead_caron          = rough + acute + iota-subscript
+//   dead_ogonek         = smooth + grave + iota-subscript
+//   dead_doubleacute    = rough + grave + iota-subscript
+//   dead_abovering      = smooth + circumflex + iota-subscript
+//   dead_belowdot       = rough + circumflex + iota-subscript
+partial alphanumeric_keys
+xkb_symbols "polytonic_win" {
+    include "gr(basic)"
+
+    name[Group1] = "Greek (polytonic, Windows)";
+
+    // ` → diaeresis+acute;  Shift+` → ~
+    key.type[Group1] = "TWO_LEVEL";
+    key <TLDE> {[ dead_belowmacron,  asciitilde    ]};
+
+    // - → macron;  Shift+- → _
+    key <AE11> {[ dead_macron,       underscore    ]};
+
+    // = → smooth+circ;  Shift+= → rough+circ;  AltGr+= → smooth+circ+ι;  AltGr+Shift+= → rough+circ+ι
+    key.type[Group1] = "FOUR_LEVEL";
+    key <AE12> {[ dead_stroke,       dead_belowring,      dead_abovering,       dead_belowdot    ]};
+
+    // [ → circumflex;  Shift+[ → iota-sub;  AltGr+[ → circumflex+iota-sub
+    key.type[Group1] = "THREE_LEVEL";
+    key <AD11> {[ dead_tilde,        dead_iota,           dead_belowbreve       ]};
+
+    // ] → grave;  AltGr+] → grave+iota-sub
+    key <AD12> {[ dead_grave,        NoSymbol,            dead_currency         ]};
+
+    // ; → acute;  Shift+; → diaeresis;  AltGr+; → acute+iota-sub
+    key <AC10> {[ dead_acute,        dead_diaeresis,      dead_invertedbreve    ]};
+
+    // ' → smooth;  Shift+' → rough;  AltGr+' → smooth+iota-sub;  AltGr+Shift+' → rough+iota-sub
+    key.type[Group1] = "FOUR_LEVEL";
+    key <AC11> {[ dead_psili,        dead_dasia,          dead_belowcircumflex, dead_abovedot    ]};
+
+    // \ → smooth+grave;  Shift+\ → rough+grave;  AltGr+\ → smooth+grave+ι;  AltGr+Shift+\ → rough+grave+ι
+    key <BKSL> {[ dead_belowdiaeresis, dead_doublegrave,   dead_ogonek,          dead_doubleacute ]};
+
+    // / → smooth+acute;  Shift+/ → rough+acute;  AltGr+/ → smooth+acute+ι;  AltGr+Shift+/ → rough+acute+ι
+    key <AB10> {[ dead_hook,         dead_horn,           dead_belowcomma,      dead_caron       ]};
+};

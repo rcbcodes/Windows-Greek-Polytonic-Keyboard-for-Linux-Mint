@@ -1,0 +1,175 @@
+# ── Greek Polytonic Windows-style combined dead keys ──────────────────────────
+#
+# Single diacritics (dead_psili, dead_dasia, dead_acute, dead_grave, dead_tilde,
+# dead_iota, dead_diaeresis, dead_macron) are handled by the system compose file.
+# Only the combined/pre-composed dead keys need entries here.
+
+# ── diaeresis + acute  (` key) ────────────────────────────────────────────────
+<dead_belowmacron> <Greek_iota>    : "ΐ"  U0390
+<dead_belowmacron> <Greek_upsilon> : "ΰ"  U03B0
+<dead_belowmacron> <Greek_IOTA>    : "Ϊ́"
+<dead_belowmacron> <Greek_UPSILON> : "Ϋ́"
+
+# ── smooth + acute  (/ key) ───────────────────────────────────────────────────
+<dead_hook> <Greek_alpha>   : "ἄ"  U1F04
+<dead_hook> <Greek_ALPHA>   : "Ἄ"  U1F0C
+<dead_hook> <Greek_epsilon> : "ἔ"  U1F14
+<dead_hook> <Greek_EPSILON> : "Ἔ"  U1F1C
+<dead_hook> <Greek_eta>     : "ἤ"  U1F24
+<dead_hook> <Greek_ETA>     : "Ἤ"  U1F2C
+<dead_hook> <Greek_iota>    : "ἴ"  U1F34
+<dead_hook> <Greek_IOTA>    : "Ἴ"  U1F3C
+<dead_hook> <Greek_omicron> : "ὄ"  U1F44
+<dead_hook> <Greek_OMICRON> : "Ὄ"  U1F4C
+<dead_hook> <Greek_upsilon> : "ὔ"  U1F54
+<dead_hook> <Greek_omega>   : "ὤ"  U1F64
+<dead_hook> <Greek_OMEGA>   : "Ὤ"  U1F6C
+
+# ── rough + acute  (Shift+/ key) ──────────────────────────────────────────────
+<dead_horn> <Greek_alpha>   : "ἅ"  U1F05
+<dead_horn> <Greek_ALPHA>   : "Ἅ"  U1F0D
+<dead_horn> <Greek_epsilon> : "ἕ"  U1F15
+<dead_horn> <Greek_EPSILON> : "Ἕ"  U1F1D
+<dead_horn> <Greek_eta>     : "ἥ"  U1F25
+<dead_horn> <Greek_ETA>     : "Ἥ"  U1F2D
+<dead_horn> <Greek_iota>    : "ἵ"  U1F35
+<dead_horn> <Greek_IOTA>    : "Ἵ"  U1F3D
+<dead_horn> <Greek_omicron> : "ὅ"  U1F45
+<dead_horn> <Greek_OMICRON> : "Ὅ"  U1F4D
+<dead_horn> <Greek_upsilon> : "ὕ"  U1F55
+<dead_horn> <Greek_UPSILON> : "Ὕ"  U1F5D
+<dead_horn> <Greek_omega>   : "ὥ"  U1F65
+<dead_horn> <Greek_OMEGA>   : "Ὥ"  U1F6D
+
+# ── smooth + grave  (\ key) ───────────────────────────────────────────────────
+<dead_belowdiaeresis> <Greek_alpha>   : "ἂ"  U1F02
+<dead_belowdiaeresis> <Greek_ALPHA>   : "Ἂ"  U1F0A
+<dead_belowdiaeresis> <Greek_epsilon> : "ἒ"  U1F12
+<dead_belowdiaeresis> <Greek_EPSILON> : "Ἒ"  U1F1A
+<dead_belowdiaeresis> <Greek_eta>     : "ἢ"  U1F22
+<dead_belowdiaeresis> <Greek_ETA>     : "Ἢ"  U1F2A
+<dead_belowdiaeresis> <Greek_iota>    : "ἲ"  U1F32
+<dead_belowdiaeresis> <Greek_IOTA>    : "Ἲ"  U1F3A
+<dead_belowdiaeresis> <Greek_omicron> : "ὂ"  U1F42
+<dead_belowdiaeresis> <Greek_OMICRON> : "Ὂ"  U1F4A
+<dead_belowdiaeresis> <Greek_upsilon> : "ὒ"  U1F52
+<dead_belowdiaeresis> <Greek_omega>   : "ὢ"  U1F62
+<dead_belowdiaeresis> <Greek_OMEGA>   : "Ὢ"  U1F6A
+
+# ── rough + grave  (Shift+\ key) ──────────────────────────────────────────────
+<dead_doublegrave> <Greek_alpha>   : "ἃ"  U1F03
+<dead_doublegrave> <Greek_ALPHA>   : "Ἃ"  U1F0B
+<dead_doublegrave> <Greek_epsilon> : "ἓ"  U1F13
+<dead_doublegrave> <Greek_EPSILON> : "Ἓ"  U1F1B
+<dead_doublegrave> <Greek_eta>     : "ἣ"  U1F23
+<dead_doublegrave> <Greek_ETA>     : "Ἣ"  U1F2B
+<dead_doublegrave> <Greek_iota>    : "ἳ"  U1F33
+<dead_doublegrave> <Greek_IOTA>    : "Ἳ"  U1F3B
+<dead_doublegrave> <Greek_omicron> : "ὃ"  U1F43
+<dead_doublegrave> <Greek_OMICRON> : "Ὃ"  U1F4B
+<dead_doublegrave> <Greek_upsilon> : "ὓ"  U1F53
+<dead_doublegrave> <Greek_UPSILON> : "Ὓ"  U1F5B
+<dead_doublegrave> <Greek_omega>   : "ὣ"  U1F63
+<dead_doublegrave> <Greek_OMEGA>   : "Ὣ"  U1F6B
+
+# ── smooth + circumflex  (= key) ──────────────────────────────────────────────
+<dead_stroke> <Greek_alpha>   : "ἆ"  U1F06
+<dead_stroke> <Greek_ALPHA>   : "Ἆ"  U1F0E
+<dead_stroke> <Greek_eta>     : "ἦ"  U1F26
+<dead_stroke> <Greek_ETA>     : "Ἦ"  U1F2E
+<dead_stroke> <Greek_iota>    : "ἶ"  U1F36
+<dead_stroke> <Greek_IOTA>    : "Ἶ"  U1F3E
+<dead_stroke> <Greek_upsilon> : "ὖ"  U1F56
+<dead_stroke> <Greek_omega>   : "ὦ"  U1F66
+<dead_stroke> <Greek_OMEGA>   : "Ὦ"  U1F6E
+
+# ── rough + circumflex  (Shift+= key) ─────────────────────────────────────────
+<dead_belowring> <Greek_alpha>   : "ἇ"  U1F07
+<dead_belowring> <Greek_ALPHA>   : "Ἇ"  U1F0F
+<dead_belowring> <Greek_eta>     : "ἧ"  U1F27
+<dead_belowring> <Greek_ETA>     : "Ἧ"  U1F2F
+<dead_belowring> <Greek_iota>    : "ἷ"  U1F37
+<dead_belowring> <Greek_IOTA>    : "Ἷ"  U1F3F
+<dead_belowring> <Greek_upsilon> : "ὗ"  U1F57
+<dead_belowring> <Greek_UPSILON> : "Ὗ"  U1F5F
+<dead_belowring> <Greek_omega>   : "ὧ"  U1F67
+<dead_belowring> <Greek_OMEGA>   : "Ὧ"  U1F6F
+
+# ── smooth + iota-subscript  (AltGr+' key) ────────────────────────────────────
+<dead_belowcircumflex> <Greek_alpha> : "ᾀ"  U1F80
+<dead_belowcircumflex> <Greek_ALPHA> : "ᾈ"  U1F88
+<dead_belowcircumflex> <Greek_eta>   : "ᾐ"  U1F90
+<dead_belowcircumflex> <Greek_ETA>   : "ᾘ"  U1F98
+<dead_belowcircumflex> <Greek_omega> : "ᾠ"  U1FA0
+<dead_belowcircumflex> <Greek_OMEGA> : "ᾨ"  U1FA8
+
+# ── rough + iota-subscript  (AltGr+Shift+' key) ───────────────────────────────
+<dead_abovedot> <Greek_alpha> : "ᾁ"  U1F81
+<dead_abovedot> <Greek_ALPHA> : "ᾉ"  U1F89
+<dead_abovedot> <Greek_eta>   : "ᾑ"  U1F91
+<dead_abovedot> <Greek_ETA>   : "ᾙ"  U1F99
+<dead_abovedot> <Greek_omega> : "ᾡ"  U1FA1
+<dead_abovedot> <Greek_OMEGA> : "ᾩ"  U1FA9
+
+# ── circumflex + iota-subscript  (AltGr+[ key) ────────────────────────────────
+<dead_belowbreve> <Greek_alpha> : "ᾷ"  U1FB7
+<dead_belowbreve> <Greek_eta>   : "ῇ"  U1FC7
+<dead_belowbreve> <Greek_omega> : "ῷ"  U1FF7
+
+# ── grave + iota-subscript  (AltGr+] key) ─────────────────────────────────────
+<dead_currency> <Greek_alpha> : "ᾲ"  U1FB2
+<dead_currency> <Greek_eta>   : "ῂ"  U1FC2
+<dead_currency> <Greek_omega> : "ῲ"  U1FF2
+
+# ── acute + iota-subscript  (AltGr+; key) ─────────────────────────────────────
+<dead_invertedbreve> <Greek_alpha> : "ᾴ"  U1FB4
+<dead_invertedbreve> <Greek_eta>   : "ᾔ"  U1FC4
+<dead_invertedbreve> <Greek_omega> : "ῴ"  U1FF4
+
+# ── smooth + acute + iota-subscript  (AltGr+/ key) ────────────────────────────
+<dead_belowcomma> <Greek_alpha> : "ᾄ"  U1F84
+<dead_belowcomma> <Greek_ALPHA> : "ᾌ"  U1F8C
+<dead_belowcomma> <Greek_eta>   : "ᾔ"  U1F94
+<dead_belowcomma> <Greek_ETA>   : "ᾜ"  U1F9C
+<dead_belowcomma> <Greek_omega> : "ᾤ"  U1FA4
+<dead_belowcomma> <Greek_OMEGA> : "ᾬ"  U1FAC
+
+# ── rough + acute + iota-subscript  (AltGr+Shift+/ key) ──────────────────────
+<dead_caron> <Greek_alpha> : "ᾅ"  U1F85
+<dead_caron> <Greek_ALPHA> : "ᾍ"  U1F8D
+<dead_caron> <Greek_eta>   : "ᾕ"  U1F95
+<dead_caron> <Greek_ETA>   : "ᾝ"  U1F9D
+<dead_caron> <Greek_omega> : "ᾥ"  U1FA5
+<dead_caron> <Greek_OMEGA> : "ᾭ"  U1FAD
+
+# ── smooth + grave + iota-subscript  (AltGr+\ key) ────────────────────────────
+<dead_ogonek> <Greek_alpha> : "ᾂ"  U1F82
+<dead_ogonek> <Greek_ALPHA> : "ᾊ"  U1F8A
+<dead_ogonek> <Greek_eta>   : "ᾒ"  U1F92
+<dead_ogonek> <Greek_ETA>   : "ᾚ"  U1F9A
+<dead_ogonek> <Greek_omega> : "ᾢ"  U1FA2
+<dead_ogonek> <Greek_OMEGA> : "ᾪ"  U1FAA
+
+# ── rough + grave + iota-subscript  (AltGr+Shift+\ key) ──────────────────────
+<dead_doubleacute> <Greek_alpha> : "ᾃ"  U1F83
+<dead_doubleacute> <Greek_ALPHA> : "ᾋ"  U1F8B
+<dead_doubleacute> <Greek_eta>   : "ᾓ"  U1F93
+<dead_doubleacute> <Greek_ETA>   : "ᾛ"  U1F9B
+<dead_doubleacute> <Greek_omega> : "ᾣ"  U1FA3
+<dead_doubleacute> <Greek_OMEGA> : "ᾫ"  U1FAB
+
+# ── smooth + circumflex + iota-subscript  (AltGr+= key) ──────────────────────
+<dead_abovering> <Greek_alpha> : "ᾆ"  U1F86
+<dead_abovering> <Greek_ALPHA> : "ᾎ"  U1F8E
+<dead_abovering> <Greek_eta>   : "ᾖ"  U1F96
+<dead_abovering> <Greek_ETA>   : "ᾞ"  U1F9E
+<dead_abovering> <Greek_omega> : "ᾦ"  U1FA6
+<dead_abovering> <Greek_OMEGA> : "ᾮ"  U1FAE
+
+# ── rough + circumflex + iota-subscript  (AltGr+Shift+= key) ─────────────────
+<dead_belowdot> <Greek_alpha> : "ᾇ"  U1F87
+<dead_belowdot> <Greek_ALPHA> : "ᾏ"  U1F8F
+<dead_belowdot> <Greek_eta>   : "ᾗ"  U1F97
+<dead_belowdot> <Greek_ETA>   : "ᾟ"  U1F9F
+<dead_belowdot> <Greek_omega> : "ᾧ"  U1FA7
+<dead_belowdot> <Greek_OMEGA> : "ᾯ"  U1FAF
